@@ -1,3 +1,5 @@
+<img width="1672" height="941" alt="image" src="https://github.com/user-attachments/assets/507a4dcd-9af8-43f8-80c6-b9659d69b9fd" />
+
 # 🚀 SIDESCROLL v4.0.0 — YOUR SYSTEM. AT A GLANCE.
 
 ### ⚡ A New Perspective on Desktop Monitoring.

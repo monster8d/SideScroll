@@ -1,0 +1,17 @@
+[package]
+name = "netdial-hud"
+version = "4.0.0"
+edition = "2021"
+authors = ["Nilangshu Majhi"]
+description = "SideScroll — Ultra-smooth radial network & system HUD by ISOAH Data Securities Pvt. Ltd."
+
+[dependencies]
+eframe = { version = "0.31", default-features = false, features = ["glow", "default_fonts"] }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1
+strip = "symbols"
